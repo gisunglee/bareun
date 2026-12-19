@@ -1,0 +1,62 @@
+:root {
+  --fg: #1d2330;
+  --muted: #5b6475;
+  --bg: #ffffff;
+  --bg-alt: #f5f7fa;
+  --accent: #2563eb;
+  --line: #e3e7ee;
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+  z-index: 10;
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+.logo { font-weight: 700; font-size: 1.15rem; color: var(--fg); }
+.site-header nav a { margin-left: 20px; color: var(--muted); }
+.site-header nav a:hover { color: var(--fg); text-decoration: none; }
+
+.hero { padding: 120px 0 100px; text-align: center; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0 0 12px; letter-spacing: -0.02em; }
+.hero p { color: var(--muted); font-size: 1.1rem; margin: 0; }
+
+.section { padding: 72px 0; border-top: 1px solid var(--line); }
+.section:nth-of-type(odd) { background: var(--bg-alt); }
+.section h2 { margin: 0 0 12px; font-size: 1.6rem; }
+.section p { color: var(--muted); margin: 0; }
+
+.site-footer { padding: 32px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+.site-footer p { margin: 0; }
