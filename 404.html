@@ -3,16 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>페이지를 찾을 수 없습니다 - bareun</title>
-  <link rel="stylesheet" href="/bareun/assets/css/style.css">
+  <title>페이지를 찾을 수 없습니다 | 바른아이오</title>
+  <meta name="robots" content="noindex">
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #3F4A5A; background: #F5F7FA; text-align: center; padding: 24px; box-sizing: border-box; word-break: keep-all; }
+    strong { display: block; font-size: 64px; color: #0E1726; letter-spacing: -0.04em; line-height: 1; }
+    p { margin: 16px 0 28px; font-size: 17px; }
+    a { display: inline-block; background: #0B5FD0; color: #fff; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600; }
+  </style>
 </head>
 <body>
-  <main class="hero">
-    <div class="container">
-      <h1>404</h1>
-      <p>페이지를 찾을 수 없습니다.</p>
-      <p><a href="/bareun/">처음으로</a></p>
-    </div>
+  <main>
+    <strong>404</strong>
+    <p>요청하신 페이지를 찾을 수 없습니다.</p>
+    <a id="home" href="/">처음으로</a>
   </main>
+  <script>
+    // github.io/bareun/ 과 별도 도메인 모두에서 처음 화면으로
+    var seg = location.pathname.split('/')[1];
+    if (location.hostname.slice(-10) === '.github.io' && seg) document.getElementById('home').href = '/' + seg + '/';
+  </script>
 </body>
 </html>

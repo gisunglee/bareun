@@ -3,48 +3,493 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>bareun</title>
-  <meta name="description" content="bareun">
+  <title>바른아이오 | 까다로운 업무 시스템, 빠르고 합리적으로</title>
+  <meta name="description" content="10~20년 SI 현장을 거쳐 온 개발자들이 AI와 함께 일합니다. 흔한 기능은 AI로 빠르게, 아낀 시간과 비용은 귀사만의 업무 규칙에. AX 기반 SI 전문 기업 바른아이오.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="바른아이오">
+  <meta property="og:title" content="바른아이오 | 까다로운 업무 시스템, 빠르고 합리적으로">
+  <meta property="og:description" content="10~20년차 SI 개발자들의 AX 기반 SI. 흔한 기능은 AI로 빠르게, 아낀 시간과 비용은 귀사만의 업무 규칙에.">
+  <meta property="og:url" content="https://gisunglee.github.io/bareun/">
+  <meta property="og:image" content="https://gisunglee.github.io/bareun/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="logo" href="./">bareun</a>
-      <nav>
-        <a href="#about">소개</a>
-        <a href="#contact">연락</a>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="바른아이오 처음으로">
+        <span class="brand-ko">바른</span><span class="brand-dot" aria-hidden="true"></span><span class="brand-en">io</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span><span class="sr-only">메뉴 열기</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+        <a href="#services">하는 일</a>
+        <a href="#process">일하는 방식</a>
+        <a href="#specode">SPECODE</a>
+        <a href="#work">사례</a>
+        <a href="#about">회사</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">문의하기</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <h1>bareun</h1>
-        <p>사이트 준비 중입니다.</p>
+  <main id="main">
+
+    <!-- 1. Hero -->
+    <section class="hero" id="top">
+      <div class="blueprint" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-in"><span class="dim" aria-hidden="true"></span>AX(AI 전환) 기반 SI</p>
+          <h1 class="hero-in">까다로운 업무 시스템,<br>빠르고 합리적으로<br>만들어 드립니다.</h1>
+          <p class="hero-lead hero-in">10~20년 SI 현장을 거쳐 온 개발자들이 AI와 함께 일합니다. 흔한 기능은 AI로 빠르게 끝내고, 아낀 시간과 비용을 귀사만의 업무 규칙에 씁니다.</p>
+          <div class="hero-actions hero-in">
+            <a class="btn btn-primary" href="#contact">프로젝트 문의하기<span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#specode">SPECODE 알아보기</a>
+          </div>
+          <ul class="hero-facts hero-in">
+            <li><strong>10~20년</strong><span>SI 경력 개발진</span></li>
+            <li><strong>한국관광공사·한국환경공단 등</strong><span>구성원 참여 프로젝트</span></li>
+            <li><strong>SPECODE</strong><span>자체 SI 플랫폼</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual hero-in">
+          <div class="board" id="board" role="img" aria-label="구축 진행 예시. 회원·권한 화면과 목록·등록·조회 화면은 AI가 빠르게 만들고, 업종별 단가 계산 규칙과 단계별 승인·반려 흐름은 개발자가 설계하며, 테스트 명세 수행은 AI와 개발자가 함께 맡습니다.">
+            <div class="board-head">
+              <span class="board-title">신규 업무 시스템 · 구축 진행</span>
+              <span class="board-legend"><i class="lg-ai"></i>AI<i class="lg-dev"></i>개발자</span>
+            </div>
+            <ol class="board-rows">
+              <li class="board-row" data-dur="1000"><span class="st" aria-hidden="true"></span><span class="lb">회원·권한 화면</span><span class="ow ow-ai">AI</span><span class="bar"><i></i></span></li>
+              <li class="board-row" data-dur="1100"><span class="st" aria-hidden="true"></span><span class="lb">목록·등록·조회 화면</span><span class="ow ow-ai">AI</span><span class="bar"><i></i></span></li>
+              <li class="board-row" data-dur="2300"><span class="st" aria-hidden="true"></span><span class="lb">업종별 단가 계산 규칙</span><span class="ow ow-dev">개발자</span><span class="bar"><i></i></span></li>
+              <li class="board-row" data-dur="2500"><span class="st" aria-hidden="true"></span><span class="lb">단계별 승인·반려 흐름</span><span class="ow ow-dev">개발자</span><span class="bar"><i></i></span></li>
+              <li class="board-row" data-dur="1500"><span class="st" aria-hidden="true"></span><span class="lb">테스트 명세 수행</span><span class="ow ow-both">AI + 개발자</span><span class="bar"><i></i></span></li>
+            </ol>
+            <div class="board-foot">
+              <span class="foot-state"><i></i>오픈 준비 완료</span>
+              <span class="foot-note">흔한 것은 빠르게, 특별한 것은 정확하게</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="about" class="section">
-      <div class="container">
-        <h2>소개</h2>
-        <p>여기에 소개 내용을 넣습니다.</p>
+    <!-- 2. 참여 이력 -->
+    <section class="clients" id="clients" aria-labelledby="clients-title">
+      <div class="container clients-inner">
+        <div class="clients-copy reveal">
+          <p class="eyebrow"><span class="dim" aria-hidden="true"></span>참여 이력</p>
+          <h2 id="clients-title" class="h3">저희 개발자들이 거쳐 온 현장입니다.</h2>
+          <p>공공기관부터 대기업, 회계법인까지 서로 다른 업무를 시스템으로 만들어 왔습니다.</p>
+        </div>
+        <div class="clients-list-wrap">
+          <ul class="clients-list">
+            <li class="reveal"><strong>한국관광공사</strong><span>공공 · 관광</span></li>
+            <li class="reveal"><strong>한국환경공단</strong><span>공공 · 환경</span></li>
+            <li class="reveal"><strong>LG전자</strong><span>제조</span></li>
+            <li class="reveal"><strong>롯데렌터카</strong><span>모빌리티</span></li>
+            <li class="reveal"><strong>안진회계법인</strong><span>회계 · 컨설팅</span></li>
+          </ul>
+          <p class="clients-note reveal">구성원이 개발에 참여한 프로젝트입니다(구성원 경력 포함).</p>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
+    <!-- 3. 왜 바른아이오 -->
+    <section class="section" id="why" aria-labelledby="why-title">
       <div class="container">
-        <h2>연락</h2>
-        <p>여기에 연락처를 넣습니다.</p>
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="dim" aria-hidden="true"></span>왜 바른아이오인가</p>
+          <h2 id="why-title">흔한 시스템은 AI가 만듭니다.<br>특별한 업무는 경험이 만듭니다.</h2>
+          <p class="lead">요즘은 직접 만들어 보겠다는 회사가 많습니다. 회원 관리나 게시판처럼 보편적인 기능이라면 AI만으로도 충분합니다. 하지만 거래처마다 다른 단가 규칙, 우리 회사만의 결재 단계, 기관마다 다른 제출 절차처럼 예외가 더 많은 업무를 만나면 이야기가 달라집니다. 바른아이오는 바로 그 지점에서 일합니다.</p>
+        </div>
+
+        <figure class="spectrum reveal" id="spectrum">
+          <div class="spectrum-chart">
+            <span class="spectrum-y">구축 난이도</span>
+            <svg viewBox="0 0 640 260" preserveAspectRatio="none" role="img" aria-label="개념도. 보편 업무에서 특화 업무로 갈수록 AI 단독 개발의 어려움이 가파르게 커집니다. 바른아이오는 특화 업무 구간에서 일합니다.">
+              <defs>
+                <linearGradient id="bandGrad" x1="0" x2="1" y1="0" y2="0">
+                  <stop offset="0" stop-color="#0B5FD0" stop-opacity="0"/>
+                  <stop offset=".25" stop-color="#0B5FD0" stop-opacity=".09"/>
+                  <stop offset="1" stop-color="#0B5FD0" stop-opacity=".13"/>
+                </linearGradient>
+              </defs>
+              <g class="sp-grid">
+                <line x1="0" y1="65" x2="640" y2="65"/><line x1="0" y1="130" x2="640" y2="130"/><line x1="0" y1="195" x2="640" y2="195"/>
+              </g>
+              <rect class="sp-band" x="256" y="0" width="384" height="250" fill="url(#bandGrad)"/>
+              <line class="sp-band-edge" x1="256" y1="0" x2="256" y2="250"/>
+              <path class="sp-curve" d="M0,236 C150,232 250,222 330,196 S500,110 560,56 S620,14 640,8"/>
+              <line class="sp-axis" x1="0" y1="250" x2="640" y2="250"/>
+            </svg>
+            <span class="spectrum-band-label">바른아이오가 일하는 구간</span>
+            <span class="spectrum-curve-label">AI 단독 개발의 어려움</span>
+          </div>
+          <ol class="spectrum-x">
+            <li>게시판·회원</li>
+            <li>결재·일정</li>
+            <li>업종별 정산·단가 규칙</li>
+            <li>단계별 작성·검토·마감</li>
+            <li>외부 연계·복잡한 집계</li>
+          </ol>
+          <figcaption><span>보편 업무</span><span class="spectrum-arrow" aria-hidden="true"></span><span>특화 업무</span><em>개념도</em></figcaption>
+        </figure>
+
+        <ol class="points">
+          <li class="point reveal">
+            <span class="point-no">01</span>
+            <h3>업무 규칙은 문서보다 사람에게 있습니다.</h3>
+            <p>담당자 인터뷰와 현행 분석으로 숨은 규칙을 찾아 설계에 남깁니다.</p>
+          </li>
+          <li class="point reveal">
+            <span class="point-no">02</span>
+            <h3>예외가 곧 본업입니다.</h3>
+            <p>반려, 재작성, 중간 변경처럼 예외 흐름부터 설계합니다.</p>
+          </li>
+          <li class="point reveal">
+            <span class="point-no">03</span>
+            <h3>데이터는 서로 얽혀 있습니다.</h3>
+            <p>외부 시스템 연계, 이력 관리, 정합성 검증까지 함께 봅니다.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. 하는 일 -->
+    <section class="section section-tint" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="dim" aria-hidden="true"></span>하는 일</p>
+          <h2 id="services-title">업무에 꼭 맞는 시스템,<br>저희가 만들어 드립니다.</h2>
+          <p class="lead">규모가 크지 않아도 괜찮습니다. 반복되는 화면과 코드는 AI가 만들기 때문에, 비용은 업무를 이해하고 설계하는 데에 집중됩니다.</p>
+        </div>
+        <div class="cards cards-2">
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="7" cy="8" r="3"/><circle cx="7" cy="24" r="3"/><circle cx="25" cy="16" r="3"/><path d="M10 8h4a4 4 0 0 1 4 4v0a4 4 0 0 0 4 4h0M10 24h4a4 4 0 0 0 4-4v0a4 4 0 0 1 4-4"/></svg>
+            <h3>특화 업무 시스템</h3>
+            <p>정형화되지 않은 업무 프로세스를 시스템으로 만듭니다. 작성·검토·승인·마감처럼 단계와 권한이 얽힌 업무에 강합니다.</p>
+            <ul class="tags"><li>업무 분석</li><li>워크플로</li><li>공공 SI 경험</li></ul>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="20" width="6" height="7" rx="1"/><rect x="13" y="14" width="6" height="13" rx="1"/><rect x="21" y="7" width="6" height="20" rx="1"/></svg>
+            <h3>작게 시작하는 구축</h3>
+            <p>꼭 필요한 기능 하나부터 만들어 먼저 써 보고, 업무가 커지는 만큼 넓혀 갑니다.</p>
+            <ul class="tags"><li>핵심 기능 우선</li><li>단계별 구축</li></ul>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="8"/><path d="M20 20l7 7"/><path d="M14 10v8M10 14h8" class="thin"/></svg>
+            <h3>AI 서비스 구축</h3>
+            <p>가진 문서와 데이터로 검색·추천·질의응답 서비스를 만듭니다. 답과 함께 근거를 보여 주는 RAG 방식으로 구축합니다.</p>
+            <ul class="tags"><li>RAG</li><li>추천</li><li>문서 Q&amp;A</li></ul>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M26 16a10 10 0 0 1-17.3 6.8M6 16A10 10 0 0 1 23.3 9.2"/><path d="M23.5 4v5.5H18M8.5 28v-5.5H14"/></svg>
+            <h3>고도화와 운영</h3>
+            <p>지금 쓰고 있는 시스템을 분석해 고치고 넓힙니다. 오픈 이후의 운영과 변경 요청도 함께합니다.</p>
+            <ul class="tags"><li>현행 분석</li><li>개선</li><li>운영</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 일하는 방식 -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="dim" aria-hidden="true"></span>일하는 방식</p>
+          <h2 id="process-title">설계는 베테랑이,<br>반복은 AI가.</h2>
+          <p class="lead">사람이 잘하는 일과 AI가 잘하는 일을 나눕니다. 업무를 이해하고 판단하는 일은 경험 많은 개발자가, 반복해서 만들고 점검하는 일은 AI가 맡습니다.</p>
+        </div>
+
+        <div class="roles reveal" id="roles">
+          <div class="roles-legend" aria-hidden="true">
+            <span class="rl-head"></span>
+            <span class="rl-dev">개발자</span>
+            <span class="rl-ai">AI</span>
+          </div>
+          <div class="roles-track">
+            <div class="roles-rail" aria-hidden="true"><i class="roles-dot"></i></div>
+            <ol class="roles-cols">
+              <li class="role-col">
+                <div class="role-head"><span class="role-no">01</span><h3>듣기</h3><p>현행 업무와 숨은 규칙 정리</p></div>
+                <div class="role-cell role-dev"><em>개발자</em>인터뷰·현행 분석</div>
+                <div class="role-cell role-ai"><em>AI</em>자료 정리</div>
+              </li>
+              <li class="role-col">
+                <div class="role-head"><span class="role-no">02</span><h3>설계</h3><p>SPECODE에 화면·기능 단위로 설계</p></div>
+                <div class="role-cell role-dev"><em>개발자</em>업무 규칙 설계</div>
+                <div class="role-cell role-ai"><em>AI</em>설계 점검</div>
+              </li>
+              <li class="role-col">
+                <div class="role-head"><span class="role-no">03</span><h3>구현</h3><p>설계서를 바탕으로 코드 작성</p></div>
+                <div class="role-cell role-dev"><em>개발자</em>코드 검토</div>
+                <div class="role-cell role-ai"><em>AI</em>코드 생성</div>
+              </li>
+              <li class="role-col">
+                <div class="role-head"><span class="role-no">04</span><h3>검증</h3><p>테스트 명세로 확인, 어긋난 곳 바로잡기</p></div>
+                <div class="role-cell role-dev"><em>개발자</em>판정·보완</div>
+                <div class="role-cell role-ai"><em>AI</em>테스트 수행</div>
+              </li>
+              <li class="role-col">
+                <div class="role-head"><span class="role-no">05</span><h3>운영</h3><p>설계와 코드를 함께 관리하며 변경 대응</p></div>
+                <div class="role-cell role-dev"><em>개발자</em>변경 판단</div>
+                <div class="role-cell role-ai"><em>AI</em>영향 범위 분석</div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="compare-wrap reveal">
+          <h3 class="compare-title">일반적인 SI와 무엇이 다른가요</h3>
+          <table class="compare">
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col">일반적인 SI</th><th scope="col" class="is-ours">바른아이오 AX SI</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">설계 문서</th><td>개발이 진행될수록 실제와 멀어지기 쉽습니다</td><td class="is-ours">설계와 구현이 연결되어 함께 갱신됩니다</td></tr>
+              <tr><th scope="row">반복 개발</th><td>목록·등록·조회 화면을 사람이 반복해서 만듭니다</td><td class="is-ours">반복 코드는 AI가, 사람은 업무 규칙에 집중합니다</td></tr>
+              <tr><th scope="row">변경 대응</th><td>문서와 코드를 따로 고칩니다</td><td class="is-ours">설계를 고치고 해당 기능만 다시 구현합니다</td></tr>
+              <tr><th scope="row">비용 구조</th><td>화면 수만큼 사람이 늘고, 사람 수만큼 비용이 늡니다</td><td class="is-ours">반복 개발은 AI가 맡아, 적은 인원으로 같은 범위를 만듭니다</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SPECODE -->
+    <section class="section section-dark" id="specode" aria-labelledby="specode-title">
+      <div class="blueprint blueprint-dark" aria-hidden="true"></div>
+      <div class="container">
+        <div class="specode-head">
+          <div class="reveal">
+            <p class="eyebrow eyebrow-light"><span class="dim" aria-hidden="true"></span>자체 솔루션</p>
+            <h2 id="specode-title" class="specode-name">SPECODE</h2>
+            <p class="specode-sub">요구사항에서 테스트까지 한 줄로 잇는 SI 플랫폼</p>
+            <p class="specode-claim">AI로 SI를 하는 방법을,<br>실제 공공 사업 현장에서 다듬고 있습니다.</p>
+          </div>
+          <div class="specode-intro reveal">
+            <p>SI 프로젝트의 비용은 상당 부분 말이 어긋나는 데서 생깁니다. 요구사항 문서와 화면 설계서, 실제 코드가 서로 다른 이야기를 하기 시작하면 수정과 재작업이 끝없이 이어집니다.</p>
+            <p>SPECODE는 바른아이오가 SI 현장에서 직접 겪은 이 문제를 풀기 위해 만든 플랫폼입니다. 과업과 요구사항에서 출발해 화면, 영역, 기능까지 하나로 이어지는 설계 구조를 만들고, 그 설계를 AI 구현과 테스트에 연결합니다. 설계를 고치면 무엇을 다시 만들고 다시 시험해야 하는지가 분명해집니다.</p>
+          </div>
+        </div>
+
+        <figure class="flow reveal" id="specode-flow">
+          <svg class="flow-svg" viewBox="0 0 960 280" role="img" aria-label="SPECODE 구조도. 기획 층의 과업, 요구사항, 사용자 스토리가 설계 층의 단위업무, 화면, 영역, 기능으로 이어지고, 기능은 AI 구현, 테스트 명세, 진척률로 연결됩니다.">
+            <g class="fl-layer">
+              <text x="0" y="66">기획</text>
+              <text x="0" y="176">설계</text>
+            </g>
+            <g class="fl-links">
+              <path class="fl-link" pathLength="1" d="M226,60 H262"/>
+              <path class="fl-link" pathLength="1" d="M412,60 H448"/>
+              <path class="fl-link fl-link-dash" pathLength="1" d="M523,83 C523,128 141,112 141,147"/>
+              <path class="fl-link" pathLength="1" d="M206,170 H234"/>
+              <path class="fl-link" pathLength="1" d="M364,170 H392"/>
+              <path class="fl-link" pathLength="1" d="M522,170 H550"/>
+              <path class="fl-link fl-link-out" pathLength="1" d="M680,170 C730,170 730,96 784,96"/>
+              <path class="fl-link fl-link-out" pathLength="1" d="M680,170 H784"/>
+              <path class="fl-link fl-link-out" pathLength="1" d="M680,170 C730,170 730,244 784,244"/>
+            </g>
+            <path id="fl-pulse-path" class="fl-pulse-path" d="M151,60 H523 C523,128 141,112 141,170 H680 C730,170 730,96 784,96"/>
+            <circle class="fl-pulse" r="4.5">
+              <animateMotion id="fl-pulse-anim" dur="3.2s" begin="indefinite" fill="remove" calcMode="spline" keyTimes="0;1" keySplines="0.45 0 0.25 1">
+                <mpath href="#fl-pulse-path"/>
+              </animateMotion>
+            </circle>
+            <g class="fl-nodes">
+              <g class="fl-node" style="--i:0"><rect x="76" y="37" width="150" height="46" rx="8"/><text x="151" y="66">과업</text></g>
+              <g class="fl-node" style="--i:1"><rect x="262" y="37" width="150" height="46" rx="8"/><text x="337" y="66">요구사항</text></g>
+              <g class="fl-node" style="--i:2"><rect x="448" y="37" width="150" height="46" rx="8"/><text x="523" y="66">사용자 스토리</text></g>
+              <g class="fl-node" style="--i:3"><rect x="76" y="147" width="130" height="46" rx="8"/><text x="141" y="176">단위업무</text></g>
+              <g class="fl-node" style="--i:4"><rect x="234" y="147" width="130" height="46" rx="8"/><text x="299" y="176">화면</text></g>
+              <g class="fl-node" style="--i:5"><rect x="392" y="147" width="130" height="46" rx="8"/><text x="457" y="176">영역</text></g>
+              <g class="fl-node fl-node-key" style="--i:6"><rect x="550" y="147" width="130" height="46" rx="8"/><text x="615" y="176">기능</text></g>
+              <g class="fl-node fl-node-out" style="--i:7"><rect x="784" y="76" width="170" height="40" rx="8"/><text x="869" y="101">AI 구현</text></g>
+              <g class="fl-node fl-node-out" style="--i:8"><rect x="784" y="150" width="170" height="40" rx="8"/><text x="869" y="175">테스트 명세</text></g>
+              <g class="fl-node fl-node-out" style="--i:9"><rect x="784" y="224" width="170" height="40" rx="8"/><text x="869" y="249">진척률</text></g>
+            </g>
+          </svg>
+          <ol class="flow-list">
+            <li><span>기획</span>과업 → 요구사항 → 사용자 스토리</li>
+            <li><span>설계</span>단위업무 → 화면 → 영역 → 기능</li>
+            <li><span>연결</span>기능 → AI 구현 · 테스트 명세 · 진척률</li>
+          </ol>
+        </figure>
+
+        <ol class="features">
+          <li class="feature reveal"><span class="feature-no">01</span><h3>표준 설계 양식</h3><p>계층마다 정해진 양식이 있어, 누가 써도 빠지는 항목 없이 설계서를 채울 수 있습니다.</p></li>
+          <li class="feature reveal"><span class="feature-no">02</span><h3>데이터베이스 설계 관리</h3><p>테이블·컬럼 정의와 ERD, 공공 표준 단어 기준을 함께 관리합니다.</p></li>
+          <li class="feature reveal"><span class="feature-no">03</span><h3>AI 구현 연계</h3><p>확정된 기능 설계를 AI 개발 도구에 구현 요청으로 전달합니다.</p></li>
+          <li class="feature reveal"><span class="feature-no">04</span><h3>AI 설계 점검</h3><p>빠진 조건, 모호한 규칙, 설계 사이의 충돌을 AI가 먼저 찾아냅니다.</p></li>
+          <li class="feature reveal"><span class="feature-no">05</span><h3>테스트 명세와 수행</h3><p>기능별 테스트 케이스를 만들고, 수행 결과와 근거를 남깁니다.</p></li>
+          <li class="feature reveal"><span class="feature-no">06</span><h3>진척 자동 집계</h3><p>기능 단위 진척이 화면·업무 단위로 모여, 현황을 한눈에 봅니다.</p></li>
+        </ol>
+
+        <div class="applied reveal">
+          <div>
+            <span class="applied-label">현장 적용</span>
+            <p>환경 분야 공공 정보시스템 구축에 SPECODE를 적용하고 있습니다. 설계 변경이 잦은 공공 사업에서도 요구사항부터 테스트까지 같은 기준으로 맞춰 나갑니다.</p>
+          </div>
+          <a class="btn btn-light" data-mail-subject="[SPECODE 문의]" href="#contact">SPECODE 시연 문의<span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 사례 -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="dim" aria-hidden="true"></span>사례</p>
+          <h2 id="work-title">만들어 온 것,<br>만들고 있는 것</h2>
+        </div>
+
+        <article class="case reveal">
+          <div class="case-copy">
+            <ul class="case-labels"><li>공공 · 환경</li><li class="is-accent">SPECODE 적용</li></ul>
+            <h3>환경 분야 공공 정보시스템</h3>
+            <p>예산·결산 문서를 차수별로 작성하고 제출, 검토, 마감하는 기관 고유의 절차를 시스템으로 구현하고 있습니다. 요구사항부터 테스트까지 SPECODE로 설계하고 관리합니다.</p>
+          </div>
+          <figure class="case-visual" id="case-flow">
+            <svg viewBox="0 0 520 210" role="img" aria-label="업무 흐름. 작성, 제출, 검토, 마감 순서로 진행되고, 검토에서 반려되면 다시 작성으로 돌아가며, 이 흐름이 차수마다 반복됩니다.">
+              <rect class="cf-round" x="6" y="22" width="508" height="170" rx="12"/>
+              <text class="cf-round-label" x="498" y="180">차수마다 반복</text>
+              <path class="cf-back" pathLength="1" d="M310,96 C310,46 70,46 70,96"/>
+              <text class="cf-back-label" x="190" y="54">반려</text>
+              <g class="cf-arrows">
+                <path class="cf-arrow" pathLength="1" d="M120,118 H140"/>
+                <path class="cf-arrow" pathLength="1" d="M240,118 H260"/>
+                <path class="cf-arrow" pathLength="1" d="M360,118 H380"/>
+              </g>
+              <g class="cf-nodes">
+                <g class="cf-node" style="--i:0"><rect x="20" y="96" width="100" height="44" rx="8"/><text x="70" y="123">작성</text></g>
+                <g class="cf-node" style="--i:1"><rect x="140" y="96" width="100" height="44" rx="8"/><text x="190" y="123">제출</text></g>
+                <g class="cf-node" style="--i:2"><rect x="260" y="96" width="100" height="44" rx="8"/><text x="310" y="123">검토</text></g>
+                <g class="cf-node cf-node-end" style="--i:3"><rect x="380" y="96" width="100" height="44" rx="8"/><text x="430" y="123">마감</text></g>
+              </g>
+            </svg>
+          </figure>
+        </article>
+
+        <article class="case case-b reveal">
+          <div class="case-copy">
+            <ul class="case-labels"><li>관광 · AI</li><li class="is-accent">RAG</li></ul>
+            <h3>여행지 추천 RAG 서비스</h3>
+            <p>관광지 자료를 검색해, 근거가 되는 정보와 함께 여행지를 추천하고 일정을 제안하는 서비스를 구축했습니다. 아래에서 RAG가 답을 만드는 순서를 간단히 체험해 보실 수 있습니다.</p>
+          </div>
+        </article>
+
+        <div class="rag reveal" id="rag-demo">
+          <div class="rag-head">
+            <div class="rag-title">
+              <h3>RAG가 답을 만드는 순서</h3>
+              <p class="rag-notice">체험용 축소판입니다. 관광지 <span data-rag-count>31</span>곳 자료를 브라우저 안에서 검색하고, 추천 문장은 정해진 틀로 만듭니다. 실제 서비스에서는 임베딩 검색과 LLM이 이 자리를 맡습니다.</p>
+            </div>
+            <ol class="rag-steps" aria-label="진행 단계">
+              <li class="rag-step"><span>1</span>질문 이해</li>
+              <li class="rag-step"><span>2</span>자료 검색</li>
+              <li class="rag-step"><span>3</span>근거 기반 추천</li>
+            </ol>
+          </div>
+          <div class="rag-chips" role="group" aria-label="예시 질문">
+            <button type="button" class="rag-chip" data-q="아이와 바다 여행">아이와 바다 여행</button>
+            <button type="button" class="rag-chip" data-q="한옥과 전통시장">한옥과 전통시장</button>
+            <button type="button" class="rag-chip" data-q="가을 단풍 여행">가을 단풍 여행</button>
+            <button type="button" class="rag-chip" data-q="비 오는 날 서울 실내 여행">비 오는 날 서울 실내 여행</button>
+            <button type="button" class="rag-chip" data-q="경상도 역사 여행">경상도 역사 여행</button>
+          </div>
+          <form class="rag-form" autocomplete="off">
+            <label class="sr-only" for="rag-q">여행 질문</label>
+            <input id="rag-q" class="rag-input" type="text" maxlength="80" placeholder="직접 적어 보셔도 됩니다. 예) 부산에서 해산물 먹는 여행">
+            <button class="btn btn-primary" type="submit">추천 받기</button>
+          </form>
+          <p class="sr-only" aria-live="polite" data-rag-status></p>
+          <div class="rag-output"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. 회사 이야기 -->
+    <section class="section section-tint" id="about" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <div class="about-copy">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="dim" aria-hidden="true"></span>회사 이야기</p>
+            <h2 id="about-title">함께하는 즐거움에서,<br>바른 사람들로.</h2>
+          </div>
+          <p class="reveal">바른아이오는 ‘함께하는 즐거움’, 함거움에서 시작했습니다. SI 현장에서 만나 서로의 실력을 확인한 개발자들이 모여, 바르게 소통하고 바르게 만들고 바르게 일하자는 마음을 담아 ‘바른 사람들’이라는 뜻의 바른아이오를 세웠습니다.</p>
+          <p class="reveal">어느 현장에 가도 믿고 맡길 수 있다는 평가를 받아 왔고, 그 평가를 지키는 것이 저희 일의 기준입니다.</p>
+
+          <ol class="names reveal" id="names" aria-label="이름의 흐름: 함거움, 바른 사람들, 바른아이오">
+            <li style="--i:0"><strong>함거움</strong><span>함께하는 즐거움</span></li>
+            <li style="--i:1"><strong>바른 사람들</strong><span>바르게 일하는 사람들</span></li>
+            <li style="--i:2" class="is-now"><strong>바른아이오</strong><span>bareun.io</span></li>
+          </ol>
+        </div>
+
+        <ol class="values">
+          <li class="value reveal">
+            <h3>바르게 소통합니다</h3>
+            <p>모르는 것은 묻고, 어려운 것은 어렵다고 말합니다. 일정과 위험을 숨기지 않습니다.</p>
+          </li>
+          <li class="value reveal">
+            <h3>바르게 만듭니다</h3>
+            <p>눈에 보이는 화면보다 보이지 않는 규칙과 데이터를 먼저 챙깁니다.</p>
+          </li>
+          <li class="value reveal">
+            <h3>바르게 일합니다</h3>
+            <p>약속한 범위는 끝까지 책임지고, 오픈 이후에도 곁에 있습니다.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 9. 문의 -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <p class="eyebrow reveal"><span class="dim" aria-hidden="true"></span>문의</p>
+        <h2 id="contact-title" class="reveal">만들고 싶은 시스템이 있으신가요?</h2>
+        <p class="contact-lead reveal">아직 정리되지 않은 아이디어도 괜찮습니다. 업무 이야기를 들려주시면 꼭 필요한 것부터 함께 정리해 드립니다.</p>
+        <div class="contact-mail reveal" data-user="kangsun.lee" data-domain="bareun.io">
+          <a class="mail-address" href="#contact"><noscript>kangsun.lee [at] bareun.io</noscript></a>
+          <div class="mail-actions">
+            <a class="btn btn-primary mail-send" href="#contact">메일 보내기<span class="arrow" aria-hidden="true">→</span></a>
+            <button class="btn btn-ghost mail-copy" type="button">주소 복사</button>
+          </div>
+        </div>
+        <p class="contact-hint reveal">회사명, 하시는 업무, 필요한 시스템을 간단히 적어 주시면 더 빠르게 답변드릴 수 있습니다.</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 bareun</p>
+    <div class="container footer-inner">
+      <a class="brand brand-light" href="#top" aria-label="바른아이오 처음으로">
+        <span class="brand-ko">바른</span><span class="brand-dot" aria-hidden="true"></span><span class="brand-en">io</span>
+      </a>
+      <p class="footer-mail" data-user="kangsun.lee" data-domain="bareun.io"></p>
+      <p class="footer-copy">© 2026 바른아이오</p>
     </div>
   </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/rag-demo.js" defer></script>
 </body>
 </html>
