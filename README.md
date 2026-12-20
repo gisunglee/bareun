@@ -20,7 +20,7 @@ index.html              한 페이지 전체(문구는 모두 여기)
 assets/css/style.css    스타일
 assets/js/main.js       헤더·메뉴, 스크롤 연출, 인포그래픽, 메일 주소 조합·복사
 assets/js/rag-demo.js   RAG 체험 데모(관광지 자료 + BM25 검색 + 틀 기반 추천)
-assets/img/             파비콘, 공유 미리보기 이미지(og.png)
+assets/img/             파비콘, 로고 모양(mark.svg, 문의 섹션 무늬), 공유 미리보기 이미지(og.png)
 .nojekyll               GitHub Pages의 Jekyll 처리 끄기
 ```
 
