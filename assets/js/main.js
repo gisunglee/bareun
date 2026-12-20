@@ -74,7 +74,7 @@
   }
 
   // ---------- 인포그래픽(진입 1회) ----------
-  ['#curve', '#lanes', '#spec-mock', '#names', '.cv-map'].forEach(function (sel) {
+  ['#berg', '#curve', '#lanes', '#spec-mock', '#names', '.cv-map'].forEach(function (sel) {
     onceInView($(sel), function (el) { el.classList.add('in-view'); }, { threshold: 0.35 });
   });
 
