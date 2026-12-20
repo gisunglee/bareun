@@ -474,14 +474,17 @@ h3 { font-size: 22px; line-height: 1.4; font-weight: 700; letter-spacing: -0.04e
 
 /* ---------- 푸터 ---------- */
 .site-footer { border-top: 1px solid var(--line); }
-.footer-inner { display: flex; align-items: center; gap: 28px; padding: 34px 0; font-size: 14px; color: var(--muted); flex-wrap: wrap; }
+.footer-inner { display: flex; align-items: center; gap: 28px; padding: 34px 0 22px; font-size: 14px; color: var(--muted); flex-wrap: wrap; }
+.footer-info { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px 32px; flex-wrap: wrap; padding: 20px 0 36px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
+.footer-info ul { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.footer-info b { font-weight: 650; color: #475467; margin-right: 8px; }
 .footer-inner .brand-mark { width: 24px; height: 24px; }
 .footer-inner .brand-word { font-size: 21px; color: var(--ink); }
 .footer-mail a:hover { color: var(--blue); }
 .footer-slogan { font-weight: 600; color: var(--ink); }
 .footer-slogan span { margin-left: 8px; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.footer-copy { margin-left: auto; }
-.footer-top { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--ink); }
+.footer-copy { font-size: 13px; color: #8A94A6; }
+.footer-top { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--ink); }
 .footer-top:hover { color: var(--blue); }
 
 /* 토스트 */
@@ -596,7 +599,7 @@ h3 { font-size: 22px; line-height: 1.4; font-weight: 700; letter-spacing: -0.04e
   .slogan-main { font-size: 28px; }
   .mail-address { font-size: clamp(22px, 6.4vw, 30px); }
   .footer-inner { gap: 10px 20px; }
-  .footer-copy { margin-left: 0; }
+  .footer-info ul { flex-direction: column; gap: 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
